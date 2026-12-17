@@ -79,6 +79,26 @@ Requires the [Rust toolchain](https://rustup.rs/).
 cargo install --git https://github.com/mira444nlh/mcrypt
 ```
 
+### Nix
+
+With [Nix flakes](https://nixos.wiki/wiki/Flakes) enabled, run without installing:
+
+```sh
+nix run github:mira444nlh/mcrypt -- --help
+```
+
+Or install into your profile:
+
+```sh
+nix profile install github:mira444nlh/mcrypt
+```
+
+To work on the project, enter the development shell (Rust toolchain, rustfmt, clippy, rust-analyzer):
+
+```sh
+nix develop github:mira444nlh/mcrypt
+```
+
 ### Verify
 
 ```sh

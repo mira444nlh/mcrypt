@@ -5,7 +5,6 @@ version = "0.1.0"
 edition = "2024"
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/mira444nlh/mcrypt"
-homepage = "https://github.com/mira444nlh/mcrypt"
 
 [dependencies]
 rand = "0.10.2"
